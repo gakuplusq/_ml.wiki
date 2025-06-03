@@ -3,3 +3,5 @@
 * [CODE](https://github.com/gakuplusq/_ml/blob/main/hw1.py)
 * 對f(x,y,z) 取偏導
 * 梯度向量為∇f=(2x−2, 2y−4, 2z−6)
+* 梯度設為0可得 x=1,y=2,z=3
+* 帶回原式f(1,2,3)=-6
