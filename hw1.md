@@ -1,24 +1,5 @@
 # 習題1 
 ## 請用爬山演算法求 f = x^2 + y^2 + z^2 - 2x - 4y - 6z + 8 的最低點 
 * [CODE](https://github.com/gakuplusq/_ml/blob/main/hw1.py)
-f
-=
-x
-2
-+
-y
-2
-+
-z
-2
-−
-2
-x
-−
-4
-y
-−
-6
-z
-+
-8
+* 對f(x,y,z) 取偏導
+* 梯度向量為∇f=(2x−2, 2y−4, 2z−6)
