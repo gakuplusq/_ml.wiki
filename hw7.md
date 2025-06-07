@@ -3,23 +3,8 @@
 * [**CODE**](https://github.com/gakuplusq/_ml/blob/main/hw7.py)
 micrograd 計算出來的答案也會趨近於：
 
-𝑥
-=
-1
-x=1
 
-𝑦
-=
-2
-y=2
-
-𝑧
-=
-3
-z=3
-
-最小值 
-𝑓
-=
-0
-f=0
+*  x=1
+*  y=2
+*  z=3
+*  **最小值f=0**
