@@ -1,6 +1,6 @@
 # 習題9
 ## 請用 torch 寫一個線性回歸程式
-*假設資料符合這樣的線性關係： y=3x+2 
+* 假設資料符合這樣的線性關係： y=3x+2 
 * [**CODE**](https://github.com/gakuplusq/_ml/blob/main/hw9.py)
 * **輸出範例**
 ```py
