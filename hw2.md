@@ -1,6 +1,6 @@
 # 習題2 
 ## 請用爬山演算法求解旅行推銷員問題 
-* [CODE](https://github.com/gakuplusq/_ml/blob/main/hw2.py)
+* [**CODE**](https://github.com/gakuplusq/_ml/blob/main/hw2.py)
 ```py 
 def distance(p1, p2):
     x1, y1 = p1
