@@ -1,6 +1,6 @@
 # 期末作業
 ## 習題總整理
-* 皆使用AI編寫 看懂後並未修改
+* 習題皆使用AI編寫 看懂後並未修改
 ## [期中作業](https://github.com/gakuplusq/_ml/wiki/mid)
 ## [習題1](https://github.com/gakuplusq/_ml/wiki/hw1)
 ## [習題2](https://github.com/gakuplusq/_ml/wiki/hw2)
