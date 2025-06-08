@@ -1,1 +1,1 @@
-![](https://github.com/gakuplusq/_ml/blob/main/HOME.gif)
+![期末作業](https://github.com/gakuplusq/_ml/blob/main/HOME.gif)
