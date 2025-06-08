@@ -11,6 +11,5 @@
 ## [習題9](https://github.com/gakuplusq/_ml/wiki/hw9)
 ## [習題10](https://github.com/gakuplusq/_ml/wiki/hw10)
 ## [習題11](https://github.com/gakuplusq/_ml/wiki/hw11)
-## [習題12](https://github.com/gakuplusq/_ml/wiki/hw12)
 ## [習題13](https://github.com/gakuplusq/_ml/wiki/hw13)
 ## [習題14](https://github.com/gakuplusq/_ml/wiki/hw14)
